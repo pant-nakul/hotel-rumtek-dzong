@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, Mail, MapPin, Clock, Facebook, Instagram, MessageCircle, Star } from "lucide-react";
 import { useHotelDataSafe } from "@/components/HotelContext";
 
@@ -40,9 +41,13 @@ export default function Footer() {
                     {/* Brand */}
                     <div className="space-y-4">
                         <Link href="/" className="flex items-center gap-3">
-                            <div className="w-14 h-14 rounded-full bg-gradient-to-r from-amber-500 to-amber-700 flex items-center justify-center text-white font-bold text-2xl">
-                                H
-                            </div>
+                            <Image
+                                src="/hotel/logo.png"
+                                alt={hotelName || 'Hotel Logo'}
+                                width={56}
+                                height={56}
+                                className="rounded-full"
+                            />
                             <div>
                                 <span className="text-xl font-bold text-white">{hotelName}</span>
                                 <div className="flex gap-0.5">
