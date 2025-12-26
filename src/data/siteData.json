@@ -1,0 +1,284 @@
+{
+  "hotel": {
+    "name": "Rumtek Dzong",
+    "tagline": "Serenity in the Mountains",
+    "fullName": "Hotel Rumtek Dzong",
+    "description": "Experience authentic Himalayan hospitality at  Rumtek Dzong. Nestled in the serene hills of Sikkim with stunning views of Gangtok and the majestic mountains.",
+    "starRating": 4,
+    "phone": "+91 7668348821",
+    "email": "info@hotelrumtekdzong.com",
+    "whatsapp": "917668348821",
+    "address": {
+      "line1": "Rumtek Road",
+      "line2": "Near Rumtek Monastery",
+      "city": "Gangtok",
+      "state": "Sikkim",
+      "country": "India",
+      "pincode": "737135"
+    },
+    "fullAddress": "Rumtek Road, Near Rumtek Monastery, Gangtok, Sikkim - 737135",
+    "mapUrl": "https://maps.google.com/?q=Hotel+Rumtek+Dzong+Gangtok",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3548.123!2d88.5631!3d27.2882!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDE3JzE3LjUiTiA4OMKwMzMnNDcuMiJF!5e0!3m2!1sen!2sin!4v1",
+    "timings": {
+      "checkIn": "12:00",
+      "checkOut": "11:00",
+      "frontDesk": "24 Hours"
+    },
+    "parking": "Complimentary parking available for all guests"
+  },
+  "manager": {
+    "name": "Mr. Sanjay Upreti",
+    "firstName": "Sanjay",
+    "lastName": "Upreti",
+    "title": "Mr.",
+    "designation": "Owner & General Manager",
+    "experience": "15+ years in Hospitality",
+    "bio": "Mr. Sanjay Upreti is the proud owner of Hotel Rumtek Dzong, bringing over 15 years of hospitality experience and a passion for excellence. With a Masters in Hotel Management, Finance and Administration, he combines business acumen with a deep understanding of guest needs to create unforgettable mountain experiences.",
+    "philosophy": "Every guest deserves to experience the true essence of Sikkim's hospitality - warm, authentic, and memorable.",
+    "expertise": [
+      "Hotel Management",
+      "Finance & Administration",
+      "Guest Experience",
+      "Mountain Tourism"
+    ],
+    "approach": "Mr. Upreti believes in hands-on hospitality, personally ensuring that every guest feels at home while experiencing the best of what Sikkim has to offer.",
+    "imageUrl": "/hotel/owner-sanjay-upreti.jpg"
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Rooms",
+      "href": "/rooms"
+    },
+    {
+      "label": "Facilities",
+      "href": "/facilities"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery"
+    },
+    {
+      "label": "Reviews",
+      "href": "/reviews"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "social": {
+    "facebook": "https://facebook.com/hotelrumtekdzong",
+    "instagram": "https://instagram.com/hotelrumtekdzong",
+    "twitter": "https://twitter.com/rumtekdzong",
+    "tripadvisor": "https://tripadvisor.com/Hotel_Review-g659796-d735355-Reviews-Hotel_Rumtek_Dzong-Gangtok_East_Sikkim_Sikkim.html",
+    "whatsapp": "https://wa.me/919876543210"
+  },
+  "hero": {
+    "headline": "Your Mountain Retreat Awaits",
+    "subheadline": "Experience the magic of Sikkim at Hotel Rumtek Dzong. Where stunning Himalayan views meet warm hospitality and authentic local experiences.",
+    "ctaPrimary": "Book Now",
+    "ctaSecondary": "WhatsApp Us",
+    "backgroundImage": "/hotel/hero.jpg"
+  },
+  "whyChooseUs": [
+    {
+      "title": "Stunning Mountain Views",
+      "description": "Wake up to breathtaking panoramic views of Gangtok city and the majestic Himalayan peaks from your room.",
+      "icon": "Mountain"
+    },
+    {
+      "title": "Near Rumtek Monastery",
+      "description": "Just minutes away from the famous Rumtek Monastery, one of Sikkim's most important Buddhist centers.",
+      "icon": "MapPin"
+    },
+    {
+      "title": "Warm Hospitality",
+      "description": "Experience genuine Sikkimese warmth with our dedicated staff trained in traditional mountain hospitality.",
+      "icon": "Heart"
+    },
+    {
+      "title": "Local Cuisine",
+      "description": "Savor authentic Sikkimese and Tibetan dishes prepared by our expert chefs using fresh local ingredients.",
+      "icon": "UtensilsCrossed"
+    },
+    {
+      "title": "Peaceful Retreat",
+      "description": "Escape the city noise and find serenity in our private forest pathways and meditation spots.",
+      "icon": "TreePine"
+    },
+    {
+      "title": "Cultural Experiences",
+      "description": "Immerse yourself in local culture with arranged monastery visits, heritage walks, and cultural programs.",
+      "icon": "Sparkles"
+    }
+  ],
+  "intro": {
+    "title": "Welcome to Hotel Rumtek Dzong",
+    "content": "Perched on the serene hills overlooking Gangtok, Hotel Rumtek Dzong offers a perfect blend of comfort and cultural immersion. Our property features private forest pathways, a garden restaurant with stunning views, and rooms designed for your complete relaxation. Whether you're seeking spiritual solace at the nearby Rumtek Monastery or adventure in the Himalayan trails, we are your ideal home base in Sikkim."
+  },
+  "amenities": [
+    {
+      "name": "Garden Restaurant",
+      "description": "Open-air dining with panoramic mountain views serving local and international cuisine",
+      "icon": "UtensilsCrossed",
+      "category": "Dining"
+    },
+    {
+      "name": "Restro Bar",
+      "description": "Cozy bar serving local drinks and cocktails with a view",
+      "icon": "Wine",
+      "category": "Dining"
+    },
+    {
+      "name": "Room Service",
+      "description": "In-room dining available throughout the day",
+      "icon": "ConciergeBell",
+      "category": "Dining"
+    },
+    {
+      "name": "Conference Hall",
+      "description": "Fully equipped meeting facility for corporate events",
+      "icon": "Users",
+      "category": "Business"
+    },
+    {
+      "name": "Private Forest Pathways",
+      "description": "Scenic walking trails through our private forest area",
+      "icon": "TreePine",
+      "category": "Recreation"
+    },
+    {
+      "name": "Meditation Spot",
+      "description": "Peaceful meditation shack for spiritual reflection",
+      "icon": "Sparkles",
+      "category": "Recreation"
+    },
+    {
+      "name": "Balcony Views",
+      "description": "Private balconies with stunning views of Gangtok city",
+      "icon": "Mountain",
+      "category": "General"
+    },
+    {
+      "name": "Free WiFi",
+      "description": "High-speed internet throughout the property",
+      "icon": "Wifi",
+      "category": "General"
+    },
+    {
+      "name": "Airport Transfers",
+      "description": "Pick-up and drop-off from Bagdogra Airport",
+      "icon": "Plane",
+      "category": "Services"
+    },
+    {
+      "name": "Local Tours",
+      "description": "Arranged tours to Rumtek Monastery and nearby attractions",
+      "icon": "MapPin",
+      "category": "Services"
+    },
+    {
+      "name": "Laundry Service",
+      "description": "Same-day laundry and dry cleaning",
+      "icon": "Shirt",
+      "category": "Services"
+    },
+    {
+      "name": "24/7 Front Desk",
+      "description": "Round-the-clock assistance for all your needs",
+      "icon": "Clock",
+      "category": "Services"
+    }
+  ],
+  "roomTypes": [
+    {
+      "name": "Deluxe Room",
+      "slug": "deluxe-room",
+      "shortDescription": "Comfortable room with modern amenities and garden views.",
+      "basePrice": 3500,
+      "size": "280 sq ft",
+      "maxOccupancy": 2,
+      "bedType": "King",
+      "image": "/hotel/deluxe-room.jpg"
+    },
+    {
+      "name": "Premium Room",
+      "slug": "premium-room",
+      "shortDescription": "Spacious room with private balcony and mountain views.",
+      "basePrice": 5000,
+      "size": "350 sq ft",
+      "maxOccupancy": 2,
+      "bedType": "King",
+      "image": "/hotel/premium-room.jpg"
+    },
+    {
+      "name": "Suite Room",
+      "slug": "suite-room",
+      "shortDescription": "Luxurious suite with separate living area and panoramic views.",
+      "basePrice": 8000,
+      "size": "500 sq ft",
+      "maxOccupancy": 3,
+      "bedType": "King",
+      "image": "/hotel/suite-room.jpg"
+    },
+    {
+      "name": "Mountain View Suite",
+      "slug": "mountain-view-suite",
+      "shortDescription": "Our finest accommodation with 180° Himalayan views.",
+      "basePrice": 12000,
+      "size": "700 sq ft",
+      "maxOccupancy": 4,
+      "bedType": "King",
+      "image": "/hotel/mountain-view.jpg"
+    }
+  ],
+  "policies": {
+    "cancellation": "Free cancellation up to 48 hours before check-in. Cancellations within 48 hours will be charged one night's stay.",
+    "pets": "We do not allow pets in the hotel. Please make alternate arrangements for your furry friends.",
+    "smoking": "Smoking is strictly prohibited in all indoor areas. Designated smoking zones are available in the garden area.",
+    "children": "Children of all ages are welcome. Kids under 6 stay free when using existing bedding.",
+    "payment": "We accept all major credit cards, debit cards, UPI, and cash. A valid ID is required at check-in."
+  },
+  "faq": [
+    {
+      "question": "What are the check-in and check-out times?",
+      "answer": "Check-in time is 2:00 PM and check-out time is 11:00 AM. Early check-in and late check-out can be arranged based on availability."
+    },
+    {
+      "question": "How far is Rumtek Monastery from the hotel?",
+      "answer": "Rumtek Monastery is just 5 minutes drive from the hotel. We can arrange guided visits for our guests."
+    },
+    {
+      "question": "Do you provide airport transfers?",
+      "answer": "Yes, we provide pick-up and drop-off from Bagdogra Airport (4-5 hours drive). Please contact us for rates and booking."
+    },
+    {
+      "question": "Is WiFi available?",
+      "answer": "Yes, complimentary high-speed WiFi is available throughout the hotel property."
+    },
+    {
+      "question": "What local attractions are nearby?",
+      "answer": "Nearby attractions include Rumtek Monastery, Gangtok city, Tsomgo Lake, Nathula Pass, and various Buddhist temples."
+    },
+    {
+      "question": "Do you have a restaurant?",
+      "answer": "Yes, our garden restaurant serves breakfast, lunch, and dinner with local Sikkimese, Tibetan, and Indian cuisine."
+    },
+    {
+      "question": "Is room service available?",
+      "answer": "Yes, room service is available throughout the day. Please check the in-room menu for available items."
+    },
+    {
+      "question": "Can you arrange local tours?",
+      "answer": "Absolutely! Our concierge can arrange day tours to Gangtok, monastery visits, trekking expeditions, and cultural experiences."
+    }
+  ]
+}

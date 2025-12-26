@@ -1,0 +1,64 @@
+{
+    "faqs": [
+        {
+            "id": 1,
+            "question": "What are the check-in and check-out times?",
+            "answer": "Check-in time is 2:00 PM and check-out time is 11:00 AM. Early check-in and late check-out can be arranged based on availability. Please contact us in advance if you need flexible timings."
+        },
+        {
+            "id": 2,
+            "question": "How far is Rumtek Monastery from the hotel?",
+            "answer": "Rumtek Monastery is just 5 minutes drive from Hotel Rumtek Dzong. We can arrange guided visits for our guests. The monastery is one of the most important Buddhist centers in Sikkim."
+        },
+        {
+            "id": 3,
+            "question": "Do you provide airport transfers?",
+            "answer": "Yes, we provide pick-up and drop-off from Bagdogra Airport, which is approximately 4-5 hours drive. Please contact us in advance to arrange transfers. We can also arrange pickups from New Jalpaiguri (NJP) railway station."
+        },
+        {
+            "id": 4,
+            "question": "Is WiFi available at the hotel?",
+            "answer": "Yes, complimentary high-speed WiFi is available throughout the hotel property, including all guest rooms, the restaurant, and common areas."
+        },
+        {
+            "id": 5,
+            "question": "What are the nearby attractions?",
+            "answer": "Nearby attractions include Rumtek Monastery (5 min), Gangtok city (30 min), Tsomgo Lake (2 hours), Nathula Pass (3 hours), and various Buddhist temples. Our concierge can help arrange day tours."
+        },
+        {
+            "id": 6,
+            "question": "Do you have a restaurant?",
+            "answer": "Yes, our garden restaurant serves breakfast, lunch, and dinner with stunning mountain views. We offer authentic Sikkimese, Tibetan, and Indian cuisine. Room service is also available throughout the day."
+        },
+        {
+            "id": 7,
+            "question": "Is parking available?",
+            "answer": "Yes, complimentary parking is available for all hotel guests. The parking area is spacious and secure."
+        },
+        {
+            "id": 8,
+            "question": "How do I make a reservation?",
+            "answer": "You can book by calling us at +91 7668348821, messaging us on WhatsApp, or sending an email. Our team will confirm your reservation promptly. For the best rates, we recommend booking directly with us."
+        },
+        {
+            "id": 9,
+            "question": "Are children allowed at the hotel?",
+            "answer": "Yes, children of all ages are welcome at Hotel Rumtek Dzong. Kids under 6 stay free when using existing bedding. Extra beds can be arranged for an additional charge."
+        },
+        {
+            "id": 10,
+            "question": "What is the cancellation policy?",
+            "answer": "Free cancellation is available up to 48 hours before check-in. Cancellations within 48 hours will be charged one night's stay. For group bookings or special packages, different terms may apply."
+        },
+        {
+            "id": 11,
+            "question": "Do you allow pets?",
+            "answer": "We do not allow pets in the hotel. Please make alternate arrangements for your furry friends before your stay."
+        },
+        {
+            "id": 12,
+            "question": "What payment methods do you accept?",
+            "answer": "We accept all major credit cards, debit cards, UPI payments, and cash. A valid government ID is required at check-in for all guests."
+        }
+    ]
+}

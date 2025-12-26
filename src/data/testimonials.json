@@ -1,0 +1,58 @@
+{
+    "testimonials": [
+        {
+            "id": 1,
+            "name": "Priya Sharma",
+            "location": "Delhi, India",
+            "rating": 5,
+            "text": "What a magical experience! The views from our room were breathtaking - waking up to see the Himalayan peaks was unforgettable. Mr. Upreti and his team made us feel so welcome. The garden restaurant is a must-try!",
+            "treatment": "Suite Room Stay",
+            "date": "December 2024"
+        },
+        {
+            "id": 2,
+            "name": "Rajesh Kumar",
+            "location": "Mumbai, India",
+            "rating": 5,
+            "text": "Perfect location for exploring Sikkim. The staff arranged our Rumtek Monastery visit and local tours seamlessly. Rooms are cozy with heaters (essential in the mountains!). Highly recommend for families.",
+            "treatment": "Family Vacation",
+            "date": "November 2024"
+        },
+        {
+            "id": 3,
+            "name": "Sarah Thompson",
+            "location": "London, UK",
+            "rating": 5,
+            "text": "Authentic Himalayan hospitality at its best! The private forest pathways are so peaceful for morning walks. The local cuisine at the restaurant was delicious. A true mountain retreat experience.",
+            "treatment": "Premium Room Stay",
+            "date": "November 2024"
+        },
+        {
+            "id": 4,
+            "name": "Amit Gupta",
+            "location": "Kolkata, India",
+            "rating": 5,
+            "text": "We celebrated our anniversary here and it was magical. The mountain view suite exceeded our expectations. The team even arranged a special dinner with cake. Such personal attention to guests!",
+            "treatment": "Anniversary Celebration",
+            "date": "October 2024"
+        },
+        {
+            "id": 5,
+            "name": "Meera Agarwal",
+            "location": "Bangalore, India",
+            "rating": 5,
+            "text": "Peaceful, clean, and comfortable. The meditation spot in their garden is perfect for yoga enthusiasts. Great value for money considering the views and hospitality. Will definitely return!",
+            "treatment": "Wellness Retreat",
+            "date": "October 2024"
+        },
+        {
+            "id": 6,
+            "name": "Vikram Singh",
+            "location": "Chandigarh, India",
+            "rating": 5,
+            "text": "Third visit to Hotel Rumtek Dzong and it never disappoints. The balcony views of Gangtok city at night are spectacular. Mr. Upreti remembers returning guests by name - that's true hospitality!",
+            "treatment": "Repeat Guest",
+            "date": "September 2024"
+        }
+    ]
+}
