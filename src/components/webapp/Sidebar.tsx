@@ -134,14 +134,22 @@ export default function Sidebar() {
             <div className="h-20 flex items-center justify-center border-b border-gray-100 px-4">
                 <Link href="/" className="flex items-center">
                     {collapsed ? (
-                        <div className="w-10 h-10 rounded-full bg-gradient-to-r from-amber-500 to-amber-700 flex items-center justify-center text-white font-bold text-lg">
-                            H
-                        </div>
+                        <Image
+                            src="/hotel/logo.png"
+                            alt="Hotel Logo"
+                            width={40}
+                            height={40}
+                            className="rounded-full"
+                        />
                     ) : (
                         <div className="flex items-center gap-2">
-                            <div className="w-10 h-10 rounded-full bg-gradient-to-r from-amber-500 to-amber-700 flex items-center justify-center text-white font-bold text-lg">
-                                H
-                            </div>
+                            <Image
+                                src="/hotel/logo.png"
+                                alt="Hotel Logo"
+                                width={40}
+                                height={40}
+                                className="rounded-full"
+                            />
                             <span className="text-lg font-bold text-gray-900">Hotel CMS</span>
                         </div>
                     )}
